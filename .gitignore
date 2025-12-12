@@ -1,0 +1,9 @@
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+output/
+client_secret.json
+token.json
+.git-data/
